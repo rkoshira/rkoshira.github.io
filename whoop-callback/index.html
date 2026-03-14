@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p>code: <span id="code"></span></p>
+<script>
+const p = new URLSearchParams(window.location.search);
+document.getElementById('code').textContent = p.get('code') || 'not found';
+</script>
+</body>
+</html>
