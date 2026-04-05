@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>My Audiobooks</title>
+    <description>Kindle books converted to audiobooks</description>
+    <link>https://rkoshira.github.io/podcast</link>
+    <language>ja</language>
+    <itunes:author>Ryo Koshirakawa</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education"/>
+    <item>
+      <title>16万人の脳画像を見てきた脳医学者が教える「賢い子」に育てる究極のコツ</title>
+      <description>瀧靖之 著</description>
+      <pubDate>Sat, 05 Apr 2026 09:30:00 +0900</pubDate>
+      <enclosure url="https://github.com/rkoshira/rkoshira.github.io/releases/download/podcast-v1/kindle-capture-20260405-093246.mp3"
+                 length="142696845"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="true">https://github.com/rkoshira/rkoshira.github.io/releases/download/podcast-v1/kindle-capture-20260405-093246.mp3</guid>
+      <itunes:duration>01:58:55</itunes:duration>
+    </item>
+  </channel>
+</rss>
